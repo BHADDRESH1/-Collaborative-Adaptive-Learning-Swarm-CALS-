@@ -1,0 +1,116 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f0f 100%);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.overlay-header {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+  pointer-events: none;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 2px 10px rgba(79, 172, 254, 0.3);
+}
+
+.overlay-header p {
+  font-size: 1rem;
+  color: #aaaaaa;
+  margin-top: 10px;
+}
+
+/* Annotation Styles */
+.annotation {
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transform: translate3d(-50%, -100%, 0);
+}
+
+.annotation-label {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #000;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.annotation-description {
+  font-weight: normal;
+  font-size: 12px;
+  color: #555;
+  margin-left: 8px;
+  text-transform: none;
+}
+
+/* Specific accent colors for borders */
+.border-red {
+  border-left: 5px solid #ff4444;
+}
+
+.border-blue {
+  border-left: 5px solid #4444ff;
+}
+
+.border-green {
+  border-left: 5px solid #44ff44;
+}
+
+.border-yellow {
+  border-left: 5px solid #ffdd44;
+}
+
+.border-white {
+  border-left: 5px solid #ffffff;
+}
+
+/* The dot and line connecting to the model */
+.annotation-connector {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.annotation-dot {
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 5px white;
+}
